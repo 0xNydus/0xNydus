@@ -79,7 +79,7 @@ I'm interested in Blue Team operations, Security Operations, IT Infrastructure, 
 
 --- -->
 
-## 💼 Experience
+<!-- ## 💼 Experience
 
 ### Network Service Desk Analyst · COMPANY NAME 1
 *Sept 2024 – Feb 2026*
@@ -97,7 +97,7 @@ I'm interested in Blue Team operations, Security Operations, IT Infrastructure, 
 - Supported war rooms as the NOC subject matter expert during critical incident resolution
 - Promoted to team supervisor, managing and mentoring **6 engineers**
 
----
+--- -->
 
 ## 🔬 Featured Projects
 
@@ -108,29 +108,37 @@ I'm interested in Blue Team operations, Security Operations, IT Infrastructure, 
 | 🏢 **[Active Directory Attack & Detect Lab](https://github.com/YOUR_USERNAME/YOUR_AD_REPO)** | Windows Server 2022 and Windows 10 domain, telemetry into Splunk, simulated AD attacks mapped to detections | Splunk, Sysmon, Kali, Atomic Red Team |
 | ⚙️ **[SOC Automation Pipeline](https://github.com/YOUR_USERNAME/YOUR_AUTOMATION_REPO)** | Automated alert ingestion, IOC enrichment, case creation, and analyst-approved containment with OSINT threat intel | Wazuh, Shuffle, The Hive |
 
-📝 Investigation writeups: [YOUR MEDIUM LINK](https://medium.com/@YOUR_MEDIUM)
+<!-- 📝 Investigation writeups: [YOUR MEDIUM LINK](https://medium.com/@YOUR_MEDIUM) -->
 
 ---
 
 ## 🎓 Education & Certifications
 
 **Education**
-
-- 🎓 **MSc Cybersecurity Analytics**: University Name, Exeter, UK (Dec 2023)
-- 🎓 **BEng Computer Science Engineering**: University Name, Kochi, India (Jul 2019)
+- 🎓 **Masters Degree**: Cybersecurity Analytics
+- 🎓 **Bachelor's Degree**: Computer Science Engineering
 
 **Certifications**
 
-![BTL1](https://img.shields.io/badge/Security%20Blue%20Team-BTL1-0d1117?style=for-the-badge&labelColor=1d4ed8)
-![ISC2 CC](https://img.shields.io/badge/ISC2-Certified%20in%20Cybersecurity%20(CC)-0072BC?style=for-the-badge)
-![Splunk](https://img.shields.io/badge/Splunk-Fundamentals-000000?style=for-the-badge)
-![AttackIQ](https://img.shields.io/badge/AttackIQ-Operationalizing%20MITRE%20ATT%26CK%20v13-C8102E?style=for-the-badge)
-![Google](https://img.shields.io/badge/Google-Cybersecurity%20Certificate-4285F4?style=for-the-badge)
+<div align="left">
+
+<img src="https://img.shields.io/badge/Security_Blue_Team-BTL1-1677C8?style=for-the-badge&logoColor=white" />
+
+<img src="https://img.shields.io/badge/ISC2-Certified_in_Cybersecurity-00A651?style=for-the-badge&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Splunk-Splunk_Fundamentals-000000?style=for-the-badge&logo=splunk&logoColor=white" />
+
+<img src="https://img.shields.io/badge/AttackIQ-MITRE_ATT%26CK_Foundations-EA6D20?style=for-the-badge&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Google-Cybersecurity_Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+
+</div>
+
 <!-- Uncomment if you hold it:
 ![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=for-the-badge)
 -->
 
----
+<!-- ---
 
 ## ✍️ Writing & Community
 
@@ -140,15 +148,13 @@ I'm interested in Blue Team operations, Security Operations, IT Infrastructure, 
 | 🏆 **CTFs & Labs** | Platform or event · result or what you practiced |
 | 🌐 **Open source** | [Project](https://github.com/ORG/REPO) · your contribution |
 
-*Only list what you've actually done. Delete this section if it's still empty.*
+*Only list what you've actually done. Delete this section if it's still empty.*  -->
 
 ---
 
 ## 🧰 Tech Stack
 
-**SIEM & Detection**
-
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge)
+**SIEM & Detection** ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge)
 ![Elastic](https://img.shields.io/badge/Elastic-005571?style=for-the-badge)
 ![Sigma](https://img.shields.io/badge/Sigma-6e5494?style=for-the-badge)
 ![YARA](https://img.shields.io/badge/YARA-8B0000?style=for-the-badge)
