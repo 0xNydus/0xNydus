@@ -1,166 +1,259 @@
-<div align="center">
+ <div align="center">
 
-# YOUR NAME
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080E1C,50:123B65,100:087E8B&height=210&section=header&text=BLUE%20TEAM%20%7C%20CYBERSECURITY&fontSize=30&fontColor=FFFFFF&fontAlignY=38&desc=Security%20Operations%20%E2%80%A2%20Threat%20Detection%20%E2%80%A2%20Incident%20Response&descAlignY=58&descSize=13&animation=twinkling" width="100%" alt="Blue Team cybersecurity banner"/>
 
-### SOC Analyst · Blue Team · Detection Engineering · Incident Response
-
-*I investigate alerts, hunt for threats, and turn what I find into better detections.*
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=900&color=20D9D2&center=true&vCenter=true&width=750&lines=Blue+Team+%7C+SOC+Operations;SIEM+%7C+EDR+%7C+Security+Monitoring;Threat+Hunting+%7C+Detection+Engineering;Digital+Forensics+%7C+Incident+Response;Investigating+Threats.+Strengthening+Defences." alt="Animated blue team introduction"/>
 
 <br/>
 
-![SIEM](https://img.shields.io/badge/SIEM-Splunk%20%7C%20Sentinel%20%7C%20Wazuh-0d1117?style=for-the-badge&labelColor=1f6feb)
-![EDR](https://img.shields.io/badge/EDR-YOUR%20EDR%20TOOLS-0d1117?style=for-the-badge&labelColor=1f6feb)
-![DFIR](https://img.shields.io/badge/DFIR-Memory%20%7C%20Disk%20%7C%20Network-0d1117?style=for-the-badge&labelColor=1f6feb)
+<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-View%20Portfolio-087E8B?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio"/></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2ea043?style=flat-square)](https://YOUR_PORTFOLIO_SITE)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/YOUR_USERNAME)
-[![Email](https://img.shields.io/badge/Email-Contact-c71610?style=flat-square)](mailto:YOUR_EMAIL)
-
-**[About](#-about-me) · [Experience](#-experience) · [Projects](#-featured-projects) · [Credentials](#-education--certifications) · [Toolkit](#-toolkit) · [Contact](#-contact)**
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=0891B2&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
-## 👋 About Me
+## 👨‍💻 About Me
 
-I'm a blue team analyst who likes the part of security where a vague alert turns into a clear story. I'm most at home in a SIEM, pivoting between endpoint, network, and identity logs to work out what actually happened and what to do about it.
+I'm a cybersecurity professional with a background in IT infrastructure and network operations, holding a Master's degree in Cybersecurity Analytics.
 
-What I bring:
+With **5 years of experience** across NOC engineering, network operations and operational supervision, I've developed a strong foundation in infrastructure monitoring, incident management, troubleshooting and maintaining service availability across enterprise environments.
 
-- **Triage that holds up**: I document reasoning, not just verdicts, so the next analyst can pick up where I left off
-- **Detection mindset**: when I find a gap, I write or tune a detection for it instead of just closing the ticket
-- **Hunting habits**: I start from a hypothesis, map it to MITRE ATT&CK, and check whether the data can really answer it
-- **Clear communication**: findings written for both responders and non-technical stakeholders
+My focus is on **Blue Team operations and defensive cybersecurity**, particularly SIEM, endpoint security, threat hunting, detection engineering and incident response.
 
-> [!NOTE]
-> **Currently:** YOUR STATUS, e.g. "Open to SOC Analyst / Detection Engineer roles" or "Working as a Tier 1 analyst at COMPANY."
+I enjoy investigating suspicious activity, analysing security telemetry, understanding attacker behaviour and exploring how security tools can improve detection and response capabilities.
+
+I complement my professional background with hands-on security labs, practical investigations, certifications and technical documentation.
 
 ---
 
-## 🎯 What I Do
+## 🛡️ What I Do
 
-| Area | What it looks like in practice |
+| Domain | Focus |
 |---|---|
-| 🔎 **SIEM & Alert Triage** | Investigating alerts, correlating events across sources, escalating with clean evidence |
-| 🖥️ **EDR & Endpoint Analysis** | Process trees, persistence, lateral movement, isolation and containment decisions |
-| 🧭 **Threat Hunting** | Hypothesis-driven hunts across endpoint, network, and identity telemetry |
-| 🧬 **Digital Forensics** | Memory, disk, and log analysis, building timelines and preserving evidence |
-| 📐 **Detection Engineering** | Writing, testing, and tuning rules (Sigma, SPL, KQL) mapped to ATT&CK |
-| 🚨 **Incident Response** | Scoping, containment, eradication support, and post-incident reporting |
+| 🔎 SOC Operations | Security monitoring, alert triage, event correlation and investigation |
+| 📊 SIEM | Log analysis, detection use cases, security event monitoring and correlation |
+| 💻 Endpoint Security | Sysmon telemetry, endpoint monitoring, suspicious process activity and EDR concepts |
+| 🎯 Threat Hunting | Hypothesis-driven investigations, IOC analysis and MITRE ATT&CK |
+| ⚙️ Detection Engineering | Sigma rules, detection logic, use-case development and validation |
+| 🔬 Digital Forensics | Windows artefacts, event logs, evidence analysis and investigation timelines |
+| 🚨 Incident Response | Incident triage, investigation, containment concepts and response workflows |
+| 🌐 Network Security | Network traffic analysis, intrusion detection and protocol analysis |
 
 ---
 
-## 💼 Experience
+## 🔬 Practical Experience
 
-### YOUR TITLE · COMPANY NAME
-*Month Year – Present · Location / Remote*
+**IT Infrastructure & Network Operations | 5 Years**
 
-- What you did, in one concrete line (e.g. "Triaged X alerts per shift across Splunk and CrowdStrike, escalating confirmed incidents with full evidence")
-- A detection or tuning improvement you made, and the result
-- An incident you supported, kept anonymized (e.g. "Supported response to a credential-phishing campaign: scoped impacted users, supported containment, wrote the incident report")
-- A process you improved: runbooks, playbooks, handoff notes, or documentation
+NOC Engineer · NOC Supervisor · Network SD Analyst
 
-### YOUR PREVIOUS ROLE · COMPANY NAME
-*Month Year – Month Year*
+My professional experience provides a foundation in operational monitoring, incident handling and enterprise infrastructure support.
 
-- One or two lines on relevant or transferable work
+- L1/L2 monitoring and troubleshooting across 3,000+ devices and endpoints.
+- Infrastructure and network availability monitoring using SolarWinds and Zabbix.
+- Network troubleshooting and connectivity investigation across enterprise environments.
+- Incident and problem management, root cause analysis and service restoration.
+- ITSM workflows, SLA/KPI monitoring and operational reporting.
+- Major incident coordination and technical escalation management.
+- Supervision and mentoring of a six-member NOC engineering team.
+- Development of operational procedures, knowledge articles and technical documentation.
 
-> *No formal SOC role yet? Replace this section with **Hands-On Experience** and list lab work, CTFs, volunteer work, or internships under the same format. Labeling it honestly reads as credible.*
+**Cybersecurity Development**
+
+My dedicated cybersecurity experience is developed through postgraduate education, professional certifications, practical security labs and independent investigations.
 
 ---
 
-## 🔬 Featured Projects
+## 🚀 Featured Security Projects
 
-| Project | What it covers | Tools |
-|---|---|---|
-| 🏠 **[Home SOC Lab](https://github.com/YOUR_USERNAME/YOUR_LAB_REPO)** | Monitored environment with endpoint telemetry, log forwarding, dashboards, and attack simulation for detection practice | Wazuh, Sysmon, Splunk |
-| 🚨 **[Incident Response Writeup: NAME](https://github.com/YOUR_USERNAME/YOUR_IR_REPO)** | Full investigation: initial alert, scoping, timeline, root cause, containment, and lessons learned | Splunk, EDR, Wireshark |
-| 🧬 **[Forensics Case: NAME](https://github.com/YOUR_USERNAME/YOUR_DFIR_REPO)** | Memory and disk analysis of a simulated compromise with artifact timeline | Volatility, Autopsy |
-| 📐 **[Detection Rules Library](https://github.com/YOUR_USERNAME/YOUR_RULES_REPO)** | Sigma and KQL detections mapped to ATT&CK, with test data and false-positive notes | Sigma, Sentinel, Sysmon |
-| 🧭 **[Threat Hunt: HYPOTHESIS](https://github.com/YOUR_USERNAME/YOUR_HUNT_REPO)** | Hunt plan, queries, findings, and resulting detection ideas | Splunk, Sysmon |
+Hands-on projects and technical investigations focused on defensive security, security monitoring and incident response.
 
-<details>
-<summary><b>📄 How I structure my investigation writeups</b></summary>
+### 01. SOC Automation & Incident Response Lab
 
-<br/>
+<sub>Wazuh · TheHive · Shuffle · OSINT · Security Automation</sub>
 
-1. **Summary**: what happened, in two or three sentences
-2. **Trigger**: the alert or lead that started the investigation
-3. **Scope**: affected hosts, accounts, and time window
-4. **Timeline**: key events in order, with evidence for each
-5. **Analysis**: techniques observed, mapped to MITRE ATT&CK
-6. **Response**: containment and remediation actions
-7. **Detection gaps**: what I would add or tune to catch this sooner
-8. **Lessons learned**
+A practical SOC automation environment exploring security alert processing, threat intelligence enrichment and incident response workflows.
 
-</details>
+- Centralised security alert ingestion.
+- Automated IOC enrichment and OSINT integration.
+- Incident creation and investigation workflows.
+- Analyst-reviewed response and containment actions.
 
-📝 More writeups: [YOUR BLOG OR MEDIUM LINK](https://YOUR_BLOG)
+[Explore Project →](YOUR_SOC_AUTOMATION_REPO)
+
+### 02. Hybrid Intrusion Detection System
+
+<sub>Machine Learning · Snort · PyShark · Scapy · Python</sub>
+
+A postgraduate cybersecurity project exploring a hybrid intrusion detection approach using network traffic analysis and machine learning.
+
+- Network traffic analysis using the KDD Cup 1999 dataset.
+- Machine learning-based intrusion detection approaches.
+- Packet inspection and network analysis.
+- Detection evaluation and technical findings.
+
+[Explore Project →](YOUR_IDS_REPO)
+
+### 03. Active Directory Security Lab
+
+<sub>Windows Server 2022 · Windows 10 · Splunk · Kali Linux</sub>
+
+A practical Windows domain environment for exploring attack techniques, endpoint telemetry and defensive security monitoring.
+
+- Active Directory environment configuration.
+- Windows security logging and event analysis.
+- Attack simulation and investigation.
+- SIEM-based monitoring and detection.
+
+[Explore Project →](YOUR_AD_LAB_REPO)
+
+### 04. SOC Monitoring & Endpoint Detection Lab
+
+<sub>Windows · Linux · Sysmon · LimaCharlie · YARA</sub>
+
+An endpoint security lab exploring security telemetry, adversary simulation and detection techniques.
+
+- Endpoint telemetry collection and analysis.
+- Investigation of suspicious activity.
+- Detection development and testing.
+- Malware and threat behaviour analysis.
+
+[Explore Project →](YOUR_SOC_LAB_REPO)
+
+### 05. Threat Hunting & Investigation Writeups
+
+<sub>Threat Intelligence · MITRE ATT&CK · KQL · Log Analysis</sub>
+
+A collection of practical security investigations documenting attack behaviour, investigative methodology and defensive findings.
+
+- Security event and log analysis.
+- IOC investigation and enrichment.
+- Threat behaviour mapping to MITRE ATT&CK.
+- Investigation timelines and evidence documentation.
+- Detection opportunities and recommendations.
+
+[Explore Writeups →](YOUR_WRITEUPS_REPO)
+
+---
+
+## 🧰 Technical Toolkit
+
+<div align="center">
+
+### SIEM & Security Monitoring
+
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat-square)
+![Microsoft Sentinel](https://img.shields.io/badge/Microsoft%20Sentinel-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+
+### Endpoint Security & Detection Engineering
+
+![Sysmon](https://img.shields.io/badge/Sysmon-0078D4?style=flat-square)
+![Sigma](https://img.shields.io/badge/Sigma-6C3483?style=flat-square)
+![YARA](https://img.shields.io/badge/YARA-8B4513?style=flat-square)
+![LimaCharlie](https://img.shields.io/badge/LimaCharlie-334155?style=flat-square)
+![TheHive](https://img.shields.io/badge/TheHive-F2A900?style=flat-square)
+
+### Network Security & Analysis
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
+![Snort](https://img.shields.io/badge/Snort-EA4335?style=flat-square)
+
+### Scripting & Operating Systems
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+
+### Infrastructure & IT Operations
+
+![SolarWinds](https://img.shields.io/badge/SolarWinds-FF6600?style=flat-square)
+![Zabbix](https://img.shields.io/badge/Zabbix-DC382D?style=flat-square)
+![Cisco Meraki](https://img.shields.io/badge/Cisco%20Meraki-00A4E4?style=flat-square)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-293E40?style=flat-square&logo=servicenow&logoColor=white)
+
+</div>
 
 ---
 
 ## 🎓 Education & Certifications
 
-**Education**
+### Education
 
-- 🎓 **DEGREE, FIELD**: University Name, Year
-- 📚 Relevant coursework or training: e.g. TryHackMe path, SANS course, Blue Team Labs Online
+- **Master's Degree in Cybersecurity Analytics**
+- **Bachelor's Degree**
 
-**Certifications**
+### Professional Certifications
 
-![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=for-the-badge)
-![ISC2 CC](https://img.shields.io/badge/ISC2-CC-0072BC?style=for-the-badge)
-![YOUR CERT](https://img.shields.io/badge/ISSUER-YOUR%20CERT-555555?style=for-the-badge)
+- 🥇 Blue Team Level 1 (BTL1) — Security Blue Team
+- ISC2 Certified in Cybersecurity (CC) — ISC2
 
-*In progress: CERT NAME (expected MONTH YEAR)*
+### Additional Training & Achievements
 
----
-
-## 🧰 Toolkit
-
-**SIEM & Detection**
-
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square)
-![Microsoft Sentinel](https://img.shields.io/badge/Microsoft%20Sentinel-0078D4?style=flat-square)
-![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat-square)
-![Sigma](https://img.shields.io/badge/Sigma-6e5494?style=flat-square)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-C8102E?style=flat-square)
-
-**EDR & Endpoint**
-
-![CrowdStrike](https://img.shields.io/badge/YOUR%20EDR-444444?style=flat-square)
-![Sysmon](https://img.shields.io/badge/Sysmon-0078D6?style=flat-square)
-![Velociraptor](https://img.shields.io/badge/Velociraptor-1f6feb?style=flat-square)
-
-**Forensics & Network**
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Volatility](https://img.shields.io/badge/Volatility-555555?style=flat-square)
-![Autopsy](https://img.shields.io/badge/Autopsy-555555?style=flat-square)
-![Zeek](https://img.shields.io/badge/Zeek-555555?style=flat-square)
-
-**Scripting & Systems**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+- KC7 Security Analyst 1 & 2
+- arcX Cyber Threat Intelligence 101
+- TCM Security GRC Masterclass
+- IriusRisk Threat Modeling & Diagramming Champion
+- Huntress CTF 2026 — Rank #147
 
 ---
 
-## 📬 Contact
+## 📚 Currently Learning
 
-I'm always happy to talk about SOC work, detection ideas, or blue team careers.
+Continuously developing practical knowledge in:
 
-- 💼 **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)
-- 🌐 **Portfolio:** [YOUR_PORTFOLIO_SITE](https://YOUR_PORTFOLIO_SITE)
-- 🐙 **GitHub:** [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- ✉️ **Email:** YOUR_EMAIL
+- Advanced SIEM investigations and KQL.
+- Threat hunting and detection engineering.
+- Windows endpoint investigation and digital forensics.
+- MITRE ATT&CK-based detection development.
+- EDR and SOAR workflows.
+- Cloud security and infrastructure protection.
+- GRC frameworks and information security governance.
+
+---
+
+## 🎯 Career Direction
+
+I'm working towards a **remote SOC Analyst Tier 1 opportunity, particularly within an MSSP environment**.
+
+My immediate focus is contributing to security monitoring, alert triage, investigation and incident response while developing stronger practical SOC capabilities.
+
+My longer-term direction is to progress into:
+
+- SOC Analyst Tier 2.
+- Advanced Threat Hunting.
+- Detection Engineering.
+- Security Operations & Incident Response.
+
+I'm open to cybersecurity opportunities, technical collaborations, CTFs and knowledge-sharing initiatives.
+
+---
+
+## 🤝 Let's Connect
+
+Interested in blue-team security, SOC operations, threat detection or incident investigations?
+
+I'm always happy to connect with cybersecurity professionals and collaborate on practical security projects.
 
 <div align="center">
 
-<sub>All projects use lab data or sanitized samples. No client or employer data is published.</sub>
+<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect%20Professionally-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
+<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-087E8B?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio"/></a>
+
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Get%20In%20Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:087E8B,50:123B65,100:080E1C&height=100&section=footer" width="100%" alt="Footer banner"/>
+
+**Investigate. Understand. Detect. Defend.**
 
 </div>
