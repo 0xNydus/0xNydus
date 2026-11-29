@@ -31,11 +31,13 @@
 
 I'm a cybersecurity professional with nearly five years in IT & network monitoring, incident triage, and operational support, now focused on SOC and blue team work. I hold a Master's in Cybersecurity Analytics and the Blue Team Level 1 (BTL1) certification.
 
-My NOC background taught me how real environments behave: thousands of devices, constant noise, and the pressure of a critical-incident war room. I've paired that with hands-on security projects in SIEM, EDR, and SOAR, where I build attack-and-defend labs, tune detections, and automate response with analyst approval.
+I'm experienced in L1/L2 troubleshooting, incident and problem management, network monitoring and maintaining service availability across enterprise environments. I've paired that with hands-on security projects in SIEM, EDR, and SOAR, where I build attack-and-defend labs, tune detections, and developed automation pipelines.
 
-I'm looking for a **remote MSSP SOC Tier 1** role, with a path toward Tier 2 investigations and detection engineering.
+I'm interested in Blue Team operations, Security Operations, IT Infrastructure, and Governance, Risk & Compliance (GRC). I'm continuing to develop my technical knowledge through hands-on projects and independent learning.
 
-<!-- > 💡 *Fun fact: REPLACE WITH SOMETHING PERSONAL, like a favorite lab investigation, a CTF, or your go-to triage workflow.* -->
+<!-- I'm looking for a **remote MSSP SOC Tier 1** role, with a path toward Tier 2 investigations and detection engineering.
+
+ 💡 *Fun fact: REPLACE WITH SOMETHING PERSONAL, like a favorite lab investigation, a CTF, or your go-to triage workflow.* -->
 
 ---
 
