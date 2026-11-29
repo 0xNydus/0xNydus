@@ -5,7 +5,7 @@
 <a href="https://github.com/YOUR_USERNAME">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&height=45&lines=Investigating+alerts+and+hunting+threats;SIEM+%C2%B7+EDR+%C2%B7+SOAR+%C2%B7+DFIR;Building+detections+and+automating+response;BTL1+%C2%B7+ISC2+CC+%C2%B7+MSc+Cybersecurity+Analytics" alt="Typing intro" />
 </a>
-
+ 
 <br/>
 
 ![Profile views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat)
