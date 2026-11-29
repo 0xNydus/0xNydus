@@ -11,15 +11,17 @@
 
 <br/>
 
-![Profile views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat)
-[![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=flat&logo=github&color=1d4ed8)](https://github.com/YOUR_USERNAME?tab=followers)
-![Status](https://img.shields.io/badge/Status-Open%20to%20Work-2ea043?style=flat)
+
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/YOUR_LINKEDIN)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge)](https://YOUR_PORTFOLIO_SITE)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOUR_HANDLE)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@YOUR_MEDIUM)
+<!-- [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOUR_HANDLE)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@YOUR_MEDIUM)  -->
+
+![Profile views](https://komarev.com/ghpvc/?username=0xNydus&label=Profile%20views&color=0e75b6&style=flat)
+[![Followers](https://img.shields.io/github/followers/0xNydus?label=Followers&style=flat&logo=github&color=1d4ed8)](https://github.com/0xNydus?tab=followers)
+![Status](https://img.shields.io/badge/Status-Open%20to%20Work-2ea043?style=flat)
 
 </div>
 
@@ -33,7 +35,7 @@ My NOC background taught me how real environments behave: thousands of devices, 
 
 I'm looking for a **remote MSSP SOC Tier 1** role, with a path toward Tier 2 investigations and detection engineering.
 
-> 💡 *Fun fact: REPLACE WITH SOMETHING PERSONAL, like a favorite lab investigation, a CTF, or your go-to triage workflow.*
+<!-- > 💡 *Fun fact: REPLACE WITH SOMETHING PERSONAL, like a favorite lab investigation, a CTF, or your go-to triage workflow.* -->
 
 ---
 
