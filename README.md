@@ -1,106 +1,126 @@
-<div align="center">
+# 👋 Hi, I'm [Your Name]
 
-# Hi, I'm YOUR NAME 👋
+### Blue Team | SOC Operations | Threat Detection | Incident Response
 
-### Blue Team | SOC Analyst | Detection Engineering | Threat Hunting
+I'm focused on defensive cybersecurity, with a particular interest in Security Operations Centre (SOC) workflows, security monitoring, threat hunting and incident response.
 
-*Investigating alerts, building detections, and writing up what I learn.*
+I enjoy understanding how attacks unfold, investigating suspicious activity, analysing security telemetry and developing detection capabilities that help identify threats before they escalate.
 
-![Focus](https://img.shields.io/badge/Focus-Blue%20Team-1f6feb?style=for-the-badge)
-![SOC](https://img.shields.io/badge/Path-SOC%20Analyst-0d1117?style=for-the-badge&logo=hackthebox&logoColor=9fef00)
-![Status](https://img.shields.io/badge/Status-Open%20to%20Work-2ea043?style=for-the-badge)
+My work centres on hands-on security labs, practical investigations and technical documentation. I use these projects to strengthen my understanding of defensive security tools, investigation methodologies and real-world SOC workflows.
 
-[LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [X](https://x.com/YOUR_HANDLE) · [Medium](https://medium.com/@YOUR_MEDIUM)
-
-</div>
-
----
-
-## 🛡️ About Me
-
-I'm an aspiring SOC analyst who enjoys the detective side of security: working out what happened, how it happened, and how to catch it faster next time.
-
-My work centers on four areas:
-
-- **SOC Investigations**: triaging alerts, pivoting through logs, and separating real threats from noise
-- **Detection Engineering**: writing and tuning Sigma rules and SIEM queries, and mapping them to MITRE ATT&CK
-- **Threat Hunting**: forming hypotheses and searching endpoint and network telemetry for suspicious behavior
-- **Incident Response**: scoping, containing, and documenting incidents with clear timelines and findings
-
-I build and break things in my home lab, then write up the investigations so others can follow my reasoning.
+**Areas of Focus**
+- 🔎 SOC Operations & Security Monitoring
+- 🛡️ Threat Detection & Detection Engineering
+- 🎯 Threat Hunting & Investigation
+- 🚨 Incident Response & Digital Forensics
+- 🌐 Network Security & Traffic Analysis
 
 ---
 
-## 🧰 Core Toolkit
+## 🧰 Technical Toolkit
 
-**SIEM & Monitoring**
+### SIEM & Security Monitoring
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat-square&logo=wazuh&logoColor=white)
+![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white)
-![Microsoft Sentinel](https://img.shields.io/badge/Microsoft%20Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+### Endpoint Detection & Detection Engineering
+![Sysmon](https://img.shields.io/badge/Sysmon-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Sigma](https://img.shields.io/badge/Sigma-6C3483?style=flat-square&logoColor=white)
 
-**Detection & Telemetry**
+### Network Security & Analysis
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logoColor=white)
 
-![Sysmon](https://img.shields.io/badge/Sysmon-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Sigma](https://img.shields.io/badge/Sigma%20Rules-6e5494?style=for-the-badge)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-C8102E?style=for-the-badge)
-
-**Network Analysis**
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
-
-**Scripting & Systems**
-
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+### Scripting & Operating Systems
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
 ## 🔬 Featured Projects
 
-| Project | What it covers | Tools |
-|---|---|---|
-| 🏠 **[Home SOC Lab](https://github.com/YOUR_USERNAME/YOUR_LAB_REPO)** | Built a monitored lab with endpoint telemetry, log forwarding, and dashboards for alert triage practice | Wazuh, Sysmon, Splunk |
-| 🕵️ **[Investigation Writeup: PROJECT NAME](https://github.com/YOUR_USERNAME/YOUR_WRITEUP_REPO)** | End-to-end investigation with timeline, evidence, and findings | Splunk, Sysmon, Wireshark |
-| 📐 **[Sigma Rule Collection](https://github.com/YOUR_USERNAME/YOUR_SIGMA_REPO)** | Detection rules mapped to MITRE ATT&CK, with test data and tuning notes | Sigma, Sysmon |
-| ☁️ **[Sentinel Detection Lab](https://github.com/YOUR_USERNAME/YOUR_SENTINEL_REPO)** | Analytics rules and KQL queries for common attack behaviors | Microsoft Sentinel |
-| 🐍 **[Automation Scripts](https://github.com/YOUR_USERNAME/YOUR_SCRIPTS_REPO)** | Small utilities for log parsing, IOC enrichment, and triage tasks | Python, PowerShell, Bash |
+I use practical labs and investigation writeups to explore defensive security concepts, develop technical skills and document what I learn.
 
-📝 More investigation writeups on my [Medium](https://medium.com/@YOUR_MEDIUM).
+### 01. SOC Monitoring & Detection Lab
+**Focus:** SIEM | Log Analysis | Security Monitoring
+
+A hands-on environment for collecting, analysing and investigating security events using security monitoring tools.
+
+- Centralised log collection and analysis.
+- Endpoint telemetry and suspicious activity monitoring.
+- Alert investigation and event correlation.
+- Detection rule development and testing.
+
+[View Project →](YOUR_PROJECT_LINK)
+
+### 02. Threat Hunting & Investigation Writeups
+**Focus:** Threat Hunting | IOC Analysis | Incident Investigation
+
+Documented investigations exploring suspicious activity, attacker behaviour and defensive investigation techniques.
+
+- Analyse security logs and event timelines.
+- Investigate indicators of compromise (IOCs).
+- Map observed behaviour to MITRE ATT&CK.
+- Document findings, evidence and detection opportunities.
+
+[Explore Writeups →](YOUR_WRITEUPS_LINK)
+
+### 03. Detection Engineering & Sigma Rules
+**Focus:** Detection Development | Sigma | MITRE ATT&CK
+
+A collection of detection ideas and practical rules designed to identify suspicious behaviour across endpoint and network environments.
+
+- Develop and document Sigma detection rules.
+- Explore attack techniques and relevant telemetry.
+- Test detection logic against simulated activity.
+- Identify detection gaps and opportunities for improvement.
+
+[View Repository →](YOUR_SIGMA_LINK)
+
+### 04. Incident Response & Security Automation
+**Focus:** Incident Response | Wazuh | TheHive | Shuffle
+
+A practical security automation project exploring how security alerts can be enriched, investigated and incorporated into incident response workflows.
+
+- Security alert ingestion and processing.
+- Automated OSINT enrichment.
+- Incident creation and investigation workflows.
+- Analyst-reviewed response actions.
+
+[View Project →](YOUR_IR_PROJECT_LINK)
 
 ---
 
 ## 🎓 Certifications
 
-![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=for-the-badge&logo=comptia&logoColor=white)
-![ISC2 CC](https://img.shields.io/badge/ISC2-Certified%20in%20Cybersecurity%20(CC)-0072BC?style=for-the-badge)
+- CompTIA Security+
+- ISC2 Certified in Cybersecurity (CC)
 
 ---
 
-## 🎯 Career Goals
+## 🎯 Career Direction
 
-I'm looking for a **remote MSSP SOC Tier 1** role where I can learn from real alert volume, sharpen my triage process, and work with a strong team.
+I'm currently working towards a **remote SOC Analyst Tier 1 position within a Managed Security Service Provider (MSSP)**.
 
-From there, I want to grow into **Tier 2 investigations** and **detection engineering**, building better detections and helping reduce noise for the analysts who rely on them.
+My immediate goal is to contribute to security monitoring, alert triage, investigation and incident handling within a SOC environment.
 
----
+As I develop professionally, I aim to progress into Tier 2 security operations, advanced threat hunting and detection engineering.
 
-## 📬 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOUR_HANDLE)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@YOUR_MEDIUM)
+I'm particularly interested in opportunities that offer exposure to real-world security incidents, collaborative investigations and continuous technical development.
 
 ---
 
-<div align="center">
+## 🤝 Connect With Me
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+I'm always interested in connecting with cybersecurity professionals, exchanging technical knowledge and discussing blue-team security.
 
-*"Every alert has a story. My job is to read it accurately."*
+- 💼 **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+- 𝕏 **X:** [Follow me](YOUR_X_URL)
+- ✍️ **Medium:** [Read my articles](YOUR_MEDIUM_URL)
 
-</div>
+---
+
+*Learning continuously. Investigating methodically. Building better detections.*
