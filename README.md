@@ -40,8 +40,15 @@ I'm interested in Blue Team operations, Security Operations, IT Infrastructure, 
  💡 *Fun fact: REPLACE WITH SOMETHING PERSONAL, like a favorite lab investigation, a CTF, or your go-to triage workflow.* -->
 
 ---
+## 🔭 Areas of Interest
 
-## 🔭 What I Do
+- 🛡️ **Blue Team & SOC**: Security monitoring, alert triage and incident response.
+- ⚙️ **IT Operations**: Network monitoring, infrastructure support and incident management.
+- 📝 **GRC**: Information security frameworks, risk management and compliance.
+- 🌐 **Security Technologies**: AI, SIEM, EDR, SOAR, threat intelligence and digital forensics.
+
+
+<!-- ## 🔭 What I Do  (add after project)
 
 - 🔎 **SIEM & Alert Triage**: investigating alerts, log analysis, and escalating with clear evidence (Splunk, Elastic)
 - 🖥️ **EDR & Endpoint Detection**: detection rules, false-positive tuning, and endpoint isolation (LimaCharlie, Wazuh)
@@ -49,27 +56,28 @@ I'm interested in Blue Team operations, Security Operations, IT Infrastructure, 
 - 🧭 **Threat Hunting & Intel**: hypothesis-driven hunting with MITRE ATT&CK, YARA, Sigma, and OSINT enrichment
 - 🧬 **Digital Forensics**: memory, disk, and artifact analysis (Velociraptor, Volatility, Autopsy, KAPE)
 - 🚨 **Incident Response**: containment, case ownership, and documentation
-
+---
+-->
 ---
 
 ## 🌱 Currently Learning
 
-- Deeper **detection engineering**: rule writing, testing, and tuning
+- Deeper **detection engineering**: Improving rule writing, testing, and tuning
 - **KQL** and advanced **SPL** for faster hunting
 - Expanding SOAR playbooks and automating more of the triage workflow
 - Writing sharper, faster incident reports
 
 ---
 
-## 🤝 Open To
+<!-- ## 🤝 Open To
 
-- 💼 **Remote MSSP SOC Analyst (Tier 1)** roles
+- 💼 Cybersecurity roles - SOC Analyst, GRC
 - 📈 Growing into **Tier 2 investigations** and **detection engineering**
 - 🧪 CTFs, blue team labs, and collaborative detection projects
 - 🌐 Open source detection content (Sigma rules, YARA rules, hunting queries)
 - ☕ Conversations about SOC work and blue team careers
 
----
+--- -->
 
 ## 💼 Experience
 
