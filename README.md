@@ -269,6 +269,6 @@ I'm happy to talk about SOC work, project ideas, or breaking into cybersecurity.
 
 <!-- *Every alert has a story. My job is to read it accurately.* -->
 
-<sub>All projects use lab data or sanitized samples. No client or employer data is published.</sub>
+<!--<sub>All projects use lab data or sanitized samples. No client or employer data is published.</sub>--> 
 
 </div>
